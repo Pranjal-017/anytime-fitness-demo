@@ -1,0 +1,1175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anytime Fitness Noida Sector 104 | Premium Gym in Noida</title>
+    <meta
+      name="description"
+      content="Transform your body at Anytime Fitness Noida Sector 104. Join Noida’s premium gym with modern equipment, expert trainers, 24/7 access, and flexible membership plans. Book your free trial today."
+    />
+    <meta
+      name="keywords"
+      content="Anytime Fitness Noida Sector 104, gym in Noida, fitness center Noida, personal training, gym membership, free trial gym Noida"
+    />
+    <meta name="theme-color" content="#7c3aed" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --bg: #07070a;
+        --bg-soft: #101014;
+        --card: rgba(255, 255, 255, 0.06);
+        --card-border: rgba(255, 255, 255, 0.08);
+        --text: #f5f5f7;
+        --muted: #b9b9c2;
+        --primary: #8b5cf6;
+        --primary-dark: #6d28d9;
+        --primary-glow: rgba(139, 92, 246, 0.35);
+        --white: #ffffff;
+        --success: #25d366;
+        --shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+        --radius: 18px;
+        --container: 1180px;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      .container {
+        width: min(92%, var(--container));
+        margin: 0 auto;
+      }
+
+      .section {
+        padding: 80px 0;
+        position: relative;
+      }
+
+      .section-title {
+        font-size: clamp(2rem, 4vw, 3rem);
+        font-weight: 800;
+        line-height: 1.1;
+        margin-bottom: 14px;
+      }
+
+      .section-subtitle {
+        color: var(--muted);
+        max-width: 700px;
+        margin-bottom: 40px;
+        font-size: 1rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 14px 22px;
+        border-radius: 999px;
+        font-weight: 700;
+        transition: all 0.3s ease;
+        border: 1px solid transparent;
+        cursor: pointer;
+        min-height: 50px;
+      }
+
+      .btn-primary {
+        background: linear-gradient(
+          135deg,
+          var(--primary),
+          var(--primary-dark)
+        );
+        color: var(--white);
+        box-shadow: 0 10px 30px var(--primary-glow);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 18px 40px var(--primary-glow);
+      }
+
+      .btn-outline {
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        background: rgba(255, 255, 255, 0.04);
+        color: var(--white);
+        backdrop-filter: blur(8px);
+      }
+
+      .btn-outline:hover {
+        border-color: var(--primary);
+        color: var(--white);
+        background: rgba(139, 92, 246, 0.12);
+      }
+
+      .btn-whatsapp {
+        background: var(--success);
+        color: #fff;
+        box-shadow: 0 12px 30px rgba(37, 211, 102, 0.3);
+      }
+
+      .btn-whatsapp:hover {
+        transform: translateY(-2px);
+      }
+
+      .card {
+        background: var(--card);
+        border: 1px solid var(--card-border);
+        border-radius: var(--radius);
+        padding: 24px;
+        backdrop-filter: blur(10px);
+        box-shadow: var(--shadow);
+      }
+
+      /* Navbar */
+      .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 999;
+        background: rgba(7, 7, 10, 0.8);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      }
+
+      .nav-wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 14px 0;
+      }
+
+      .brand {
+        font-size: 1rem;
+        font-weight: 800;
+        letter-spacing: 0.3px;
+      }
+
+      .brand span {
+        color: var(--primary);
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        flex-wrap: wrap;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: color 0.3s ease;
+      }
+
+      .nav-links a:hover {
+        color: var(--white);
+      }
+
+      .nav-cta {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+
+      /* Hero */
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        background:
+          linear-gradient(180deg, rgba(7, 7, 10, 0.35), rgba(7, 7, 10, 0.9)),
+          linear-gradient(90deg, rgba(124, 58, 237, 0.22), rgba(0, 0, 0, 0.1)),
+          url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80")
+            center/cover no-repeat;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        inset: auto -10% -120px auto;
+        width: 300px;
+        height: 300px;
+        background: radial-gradient(
+          circle,
+          rgba(139, 92, 246, 0.35),
+          transparent 60%
+        );
+        filter: blur(20px);
+      }
+
+      .hero-content {
+        max-width: 760px;
+        padding: 90px 0 70px;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: rgba(139, 92, 246, 0.16);
+        border: 1px solid rgba(139, 92, 246, 0.26);
+        color: #ddd6fe;
+        font-size: 0.9rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.4rem, 6vw, 5rem);
+        line-height: 1;
+        font-weight: 900;
+        margin-bottom: 18px;
+        letter-spacing: -1.5px;
+      }
+
+      .hero p {
+        font-size: clamp(1rem, 2vw, 1.2rem);
+        color: #d7d7df;
+        max-width: 640px;
+        margin-bottom: 30px;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-bottom: 28px;
+      }
+
+      .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(90px, 160px));
+        gap: 16px;
+        margin-top: 24px;
+      }
+
+      .stat {
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 16px;
+        padding: 18px;
+        backdrop-filter: blur(10px);
+      }
+
+      .stat h3 {
+        font-size: 1.6rem;
+        color: var(--white);
+        margin-bottom: 4px;
+      }
+
+      .stat p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      /* Grids */
+      .grid {
+        display: grid;
+        gap: 22px;
+      }
+
+      .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .feature-card h3,
+      .service-card h3,
+      .plan-card h3,
+      .testimonial-card h3,
+      .contact-card h3 {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+      }
+
+      .muted {
+        color: var(--muted);
+      }
+
+      .icon {
+        width: 52px;
+        height: 52px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 14px;
+        background: linear-gradient(
+          135deg,
+          rgba(139, 92, 246, 0.18),
+          rgba(109, 40, 217, 0.25)
+        );
+        color: #d8b4fe;
+        margin-bottom: 16px;
+        border: 1px solid rgba(139, 92, 246, 0.18);
+        font-size: 1.4rem;
+        font-weight: 800;
+      }
+
+      .about-wrap {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 30px;
+        align-items: center;
+      }
+
+      .about-image {
+        border-radius: 24px;
+        overflow: hidden;
+        min-height: 420px;
+        background:
+          linear-gradient(180deg, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.35)),
+          url("https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1200&q=80")
+            center/cover no-repeat;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        box-shadow: var(--shadow);
+      }
+
+      .highlight-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        margin-top: 24px;
+      }
+
+      .highlight-item {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 18px;
+        border-radius: 16px;
+        font-weight: 700;
+        color: var(--white);
+      }
+
+      .service-card,
+      .plan-card,
+      .feature-card,
+      .testimonial-card,
+      .contact-card {
+        transition:
+          transform 0.3s ease,
+          border-color 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      .service-card:hover,
+      .plan-card:hover,
+      .feature-card:hover,
+      .testimonial-card:hover,
+      .contact-card:hover {
+        transform: translateY(-6px);
+        border-color: rgba(139, 92, 246, 0.32);
+        box-shadow: 0 22px 50px rgba(0, 0, 0, 0.4);
+      }
+
+      .plan-badge {
+        display: inline-block;
+        margin-bottom: 14px;
+        padding: 6px 12px;
+        border-radius: 999px;
+        background: rgba(139, 92, 246, 0.16);
+        color: #ddd6fe;
+        font-size: 0.82rem;
+        font-weight: 700;
+      }
+
+      .plan-features {
+        list-style: none;
+        margin: 16px 0 24px;
+      }
+
+      .plan-features li {
+        color: var(--muted);
+        margin-bottom: 10px;
+        padding-left: 18px;
+        position: relative;
+      }
+
+      .plan-features li::before {
+        content: "•";
+        color: var(--primary);
+        position: absolute;
+        left: 0;
+        top: 0;
+        font-weight: 900;
+      }
+
+      .cta-banner {
+        margin-top: 26px;
+        padding: 28px;
+        border-radius: 24px;
+        background: linear-gradient(
+          135deg,
+          rgba(139, 92, 246, 0.18),
+          rgba(109, 40, 217, 0.1)
+        );
+        border: 1px solid rgba(139, 92, 246, 0.22);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .testimonial-card p {
+        color: var(--muted);
+        margin-bottom: 16px;
+      }
+
+      .stars {
+        color: #fbbf24;
+        margin-bottom: 12px;
+        letter-spacing: 2px;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 22px;
+        align-items: stretch;
+      }
+
+      .contact-info p {
+        margin-bottom: 10px;
+        color: var(--muted);
+      }
+
+      .contact-info strong {
+        color: var(--white);
+      }
+
+      .map-wrap {
+        border-radius: 22px;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        min-height: 380px;
+        background: #111;
+        box-shadow: var(--shadow);
+      }
+
+      .map-wrap iframe {
+        width: 100%;
+        height: 100%;
+        min-height: 380px;
+        border: 0;
+      }
+
+      .footer {
+        padding: 32px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        background: #050507;
+      }
+
+      .footer-wrap {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr 1fr;
+        gap: 24px;
+      }
+
+      .footer h4 {
+        margin-bottom: 14px;
+        font-size: 1rem;
+      }
+
+      .footer p,
+      .footer a {
+        color: var(--muted);
+        font-size: 0.95rem;
+        margin-bottom: 8px;
+        display: block;
+      }
+
+      .footer a:hover {
+        color: var(--white);
+      }
+
+      .footer-bottom {
+        margin-top: 24px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        color: #8d8d96;
+        font-size: 0.9rem;
+        text-align: center;
+      }
+
+      /* Floating WhatsApp */
+      .whatsapp-float {
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        z-index: 1000;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 14px 18px;
+        border-radius: 999px;
+        background: var(--success);
+        color: #fff;
+        font-weight: 800;
+        box-shadow: 0 16px 35px rgba(37, 211, 102, 0.35);
+        transition: transform 0.3s ease;
+      }
+
+      .whatsapp-float:hover {
+        transform: translateY(-3px);
+      }
+
+      .whatsapp-float .wa-icon {
+        width: 22px;
+        height: 22px;
+        display: inline-flex;
+      }
+
+      /* Section backgrounds */
+      .bg-soft {
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.01),
+          rgba(255, 255, 255, 0.02)
+        );
+      }
+
+      /* Responsive */
+      @media (max-width: 1024px) {
+        .grid-4 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .grid-3 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .about-wrap,
+        .contact-grid,
+        .footer-wrap {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .nav-wrap {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .nav-links {
+          gap: 14px;
+        }
+
+        .nav-cta {
+          width: 100%;
+          flex-wrap: wrap;
+        }
+
+        .hero {
+          min-height: auto;
+        }
+
+        .hero-content {
+          padding: 70px 0 60px;
+        }
+
+        .hero-stats {
+          grid-template-columns: 1fr;
+        }
+
+        .grid-2,
+        .grid-3,
+        .grid-4,
+        .highlight-list {
+          grid-template-columns: 1fr;
+        }
+
+        .cta-banner {
+          align-items: flex-start;
+        }
+
+        .whatsapp-float {
+          right: 14px;
+          bottom: 14px;
+          padding: 13px 16px;
+          font-size: 0.92rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-wrap">
+        <a href="#home" class="brand"
+          >Anytime Fitness <span>Noida Sector 104</span></a
+        >
+
+        <nav class="nav-links">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#plans">Plans</a>
+          <a href="#why-us">Why Choose Us</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-cta">
+          <a href="#contact" class="btn btn-outline">Book Free Trial</a>
+          <a
+            href="https://wa.me/919355194600"
+            target="_blank"
+            class="btn btn-whatsapp"
+            >Chat on WhatsApp</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">Premium Fitness Experience in Noida</div>
+          <h1>Transform Your Body at Anytime Fitness</h1>
+          <p>
+            Join Noida’s most premium gym with world-class equipment and expert
+            trainers. Train harder, stay motivated, and achieve your fitness
+            goals with personalized support.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Book Free Trial</a>
+            <a
+              href="https://wa.me/919355194600"
+              target="_blank"
+              class="btn btn-outline"
+              >Chat on WhatsApp</a
+            >
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <h3>24/7</h3>
+              <p>Gym Access</p>
+            </div>
+            <div class="stat">
+              <h3>100%</h3>
+              <p>Expert Guidance</p>
+            </div>
+            <div class="stat">
+              <h3>5★</h3>
+              <p>Member Experience</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section bg-soft" id="about">
+      <div class="container">
+        <div class="about-wrap">
+          <div>
+            <h2 class="section-title">
+              About Anytime Fitness Noida Sector 104
+            </h2>
+            <p class="section-subtitle">
+              At Anytime Fitness Noida Sector 104, we combine a premium workout
+              environment, advanced equipment, and professional coaching to help
+              you build strength, lose weight, and stay consistent. Whether
+              you're just starting out or already deep into your fitness
+              journey, we provide the support and flexibility you need.
+            </p>
+
+            <div class="highlight-list">
+              <div class="highlight-item">Certified Trainers</div>
+              <div class="highlight-item">Modern Equipment</div>
+              <div class="highlight-item">Flexible Membership Plans</div>
+              <div class="highlight-item">Personal Training Available</div>
+            </div>
+
+            <div style="margin-top: 28px">
+              <a href="#plans" class="btn btn-primary"
+                >Explore Membership Plans</a
+              >
+            </div>
+          </div>
+
+          <div class="about-image" aria-label="Gym training area image"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <h2 class="section-title">Services & Offerings</h2>
+        <p class="section-subtitle">
+          Everything you need under one roof to transform your fitness journey
+          with confidence.
+        </p>
+
+        <div class="grid grid-3">
+          <div class="card service-card">
+            <div class="icon">🏋</div>
+            <h3>Strength Training</h3>
+            <p class="muted">
+              Build muscle, increase endurance, and train with top-quality free
+              weights and machines.
+            </p>
+          </div>
+
+          <div class="card service-card">
+            <div class="icon">🏃</div>
+            <h3>Cardio Training</h3>
+            <p class="muted">
+              Improve stamina and burn calories with advanced treadmills,
+              cycles, and cardio stations.
+            </p>
+          </div>
+
+          <div class="card service-card">
+            <div class="icon">💪</div>
+            <h3>Personal Training</h3>
+            <p class="muted">
+              Get customized workout plans and dedicated support from expert
+              fitness coaches.
+            </p>
+          </div>
+
+          <div class="card service-card">
+            <div class="icon">🔥</div>
+            <h3>Group Classes</h3>
+            <p class="muted">
+              Stay motivated with high-energy sessions designed to make workouts
+              fun and effective.
+            </p>
+          </div>
+
+          <div class="card service-card">
+            <div class="icon">⚖</div>
+            <h3>Weight Loss Programs</h3>
+            <p class="muted">
+              Structured fitness guidance to help you lose fat, stay
+              accountable, and see measurable progress.
+            </p>
+          </div>
+
+          <div class="card service-card">
+            <div class="icon">⏱</div>
+            <h3>Flexible Workout Hours</h3>
+            <p class="muted">
+              Train at your convenience with a schedule that supports your
+              lifestyle and routine.
+            </p>
+          </div>
+        </div>
+
+        <div class="cta-banner">
+          <div>
+            <h3 style="margin-bottom: 8px; font-size: 1.4rem">
+              Ready to start your fitness transformation?
+            </h3>
+            <p class="muted">
+              Book a free trial session or speak with our team on WhatsApp
+              today.
+            </p>
+          </div>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap">
+            <a href="#contact" class="btn btn-primary">Book Free Trial</a>
+            <a
+              href="https://wa.me/919355194600"
+              target="_blank"
+              class="btn btn-whatsapp"
+              >Chat on WhatsApp</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Membership Plans -->
+    <section class="section bg-soft" id="plans">
+      <div class="container">
+        <h2 class="section-title">Membership Plans</h2>
+        <p class="section-subtitle">
+          Choose a plan that fits your goals and lifestyle. Contact us for
+          pricing and current offers.
+        </p>
+
+        <div class="grid grid-3">
+          <div class="card plan-card">
+            <span class="plan-badge">Starter Choice</span>
+            <h3>Basic Plan</h3>
+            <p class="muted">
+              Perfect for individuals looking for regular gym access and a
+              premium workout environment.
+            </p>
+            <ul class="plan-features">
+              <li>Gym floor access</li>
+              <li>Strength & cardio equipment</li>
+              <li>Flexible timings</li>
+              <li>Supportive staff assistance</li>
+            </ul>
+            <a
+              href="https://wa.me/919355194600"
+              target="_blank"
+              class="btn btn-primary"
+              >Contact for Pricing</a
+            >
+          </div>
+
+          <div
+            class="card plan-card"
+            style="border-color: rgba(139, 92, 246, 0.26)"
+          >
+            <span class="plan-badge">Most Popular</span>
+            <h3>Premium Plan</h3>
+            <p class="muted">
+              Best for members who want a complete fitness experience with
+              additional support and flexibility.
+            </p>
+            <ul class="plan-features">
+              <li>Full gym access</li>
+              <li>Priority support</li>
+              <li>Advanced fitness guidance</li>
+              <li>Better value for long-term training</li>
+            </ul>
+            <a
+              href="https://wa.me/919355194600"
+              target="_blank"
+              class="btn btn-primary"
+              >Contact for Pricing</a
+            >
+          </div>
+
+          <div class="card plan-card">
+            <span class="plan-badge">Goal Focused</span>
+            <h3>Personal Training Plan</h3>
+            <p class="muted">
+              Ideal for serious transformations with one-on-one coaching and
+              customized fitness programs.
+            </p>
+            <ul class="plan-features">
+              <li>Dedicated personal trainer</li>
+              <li>Customized workout plan</li>
+              <li>Progress tracking</li>
+              <li>High accountability & motivation</li>
+            </ul>
+            <a
+              href="https://wa.me/919355194600"
+              target="_blank"
+              class="btn btn-primary"
+              >Contact for Pricing</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section" id="why-us">
+      <div class="container">
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="section-subtitle">
+          We go beyond just equipment — we deliver an environment built for
+          consistency, results, and motivation.
+        </p>
+
+        <div class="grid grid-4">
+          <div class="card feature-card">
+            <div class="icon">🕛</div>
+            <h3>24/7 Access</h3>
+            <p class="muted">
+              Train anytime that suits your busy schedule without compromising
+              your fitness routine.
+            </p>
+          </div>
+
+          <div class="card feature-card">
+            <div class="icon">✨</div>
+            <h3>Hygienic Environment</h3>
+            <p class="muted">
+              Clean, safe, and well-maintained workout spaces to ensure a
+              comfortable experience.
+            </p>
+          </div>
+
+          <div class="card feature-card">
+            <div class="icon">🎯</div>
+            <h3>Expert Coaches</h3>
+            <p class="muted">
+              Our certified trainers help you train smarter, stay safe, and get
+              better results.
+            </p>
+          </div>
+
+          <div class="card feature-card">
+            <div class="icon">🤝</div>
+            <h3>Community Support</h3>
+            <p class="muted">
+              Be part of a motivating fitness community that keeps you inspired
+              and accountable.
+            </p>
+          </div>
+        </div>
+
+        <div class="cta-banner">
+          <div>
+            <h3 style="margin-bottom: 8px; font-size: 1.4rem">
+              Experience the difference for yourself
+            </h3>
+            <p class="muted">
+              Visit the gym, meet our trainers, and start with a free trial.
+            </p>
+          </div>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap">
+            <a href="#contact" class="btn btn-primary">Book Free Trial</a>
+            <a
+              href="https://wa.me/919355194600"
+              target="_blank"
+              class="btn btn-outline"
+              >Chat on WhatsApp</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section bg-soft" id="testimonials">
+      <div class="container">
+        <h2 class="section-title">What Our Members Say</h2>
+        <p class="section-subtitle">
+          Real experiences from members who trust us with their fitness journey.
+        </p>
+
+        <div class="grid grid-3">
+          <div class="card testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              “Amazing gym atmosphere, great trainers, and top-class machines.
+              I’ve seen a big change in my strength and energy levels since
+              joining.”
+            </p>
+            <h3>Rahul S.</h3>
+            <span class="muted">Member</span>
+          </div>
+
+          <div class="card testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              “The gym is always clean, well-maintained, and motivating. The
+              staff is supportive and the personal training sessions are truly
+              worth it.”
+            </p>
+            <h3>Neha M.</h3>
+            <span class="muted">Member</span>
+          </div>
+
+          <div class="card testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              “Flexible timings and premium equipment make this one of the best
+              gyms in Noida. Highly recommended for anyone serious about
+              fitness.”
+            </p>
+            <h3>Amit K.</h3>
+            <span class="muted">Member</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact & Visit Us</h2>
+        <p class="section-subtitle">
+          Ready to join? Reach out now to book your free trial or learn more
+          about memberships.
+        </p>
+
+        <div class="contact-grid">
+          <div class="card contact-card contact-info">
+            <h3>Anytime Fitness Noida Sector 104</h3>
+            <p>
+              <strong>Address:</strong><br />
+              KH-587, 3rd floor, Moolchand Tower, near C.S Rana Complex, Block
+              I, Sector 22, Noida, Uttar Pradesh 201307
+            </p>
+            <p>
+              <strong>Phone:</strong> <a href="tel:09355194600">09355194600</a>
+            </p>
+            <p>
+              <strong>WhatsApp:</strong>
+              <a href="https://wa.me/919355194600" target="_blank"
+                >Chat with us instantly</a
+              >
+            </p>
+
+            <div
+              style="
+                display: flex;
+                gap: 12px;
+                flex-wrap: wrap;
+                margin-top: 18px;
+              "
+            >
+              <a href="tel:09355194600" class="btn btn-outline">Call Now</a>
+              <a
+                href="https://wa.me/919355194600"
+                target="_blank"
+                class="btn btn-whatsapp"
+                >Chat on WhatsApp</a
+              >
+            </div>
+
+            <div class="cta-banner" style="margin-top: 24px">
+              <div>
+                <h3 style="margin-bottom: 8px; font-size: 1.2rem">
+                  Claim Your Free Trial Today
+                </h3>
+                <p class="muted">
+                  Send us a message and our team will help you get started.
+                </p>
+              </div>
+              <div>
+                <a
+                  href="https://wa.me/919355194600"
+                  target="_blank"
+                  class="btn btn-primary"
+                  >Book Free Trial</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="map-wrap">
+            <iframe
+              src="https://www.google.com/maps?q=KH-587,%203rd%20floor,%20Moolchand%20Tower,%20near%20C.S%20Rana%20Complex,%20Block%20I,%20Sector%2022,%20Noida,%20Uttar%20Pradesh%20201307&z=16&output=embed"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Anytime Fitness Noida Sector 104 Location"
+            >
+            </iframe>
+          </div>
+        </div>
+
+        <div style="margin-top: 20px">
+          <a
+            href="https://maps.app.goo.gl/BRnaCUpaXtRwxiNv9"
+            target="_blank"
+            class="btn btn-outline"
+            >Open Google Maps</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-wrap">
+          <div>
+            <h4>Anytime Fitness Noida Sector 104</h4>
+            <p>
+              Premium fitness, expert coaching, and a motivating environment
+              designed to help you achieve real results.
+            </p>
+          </div>
+
+          <div>
+            <h4>Quick Links</h4>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#plans">Membership Plans</a>
+            <a href="#contact">Contact</a>
+          </div>
+
+          <div>
+            <h4>Contact Info</h4>
+            <a href="tel:09355194600">09355194600</a>
+            <a href="https://wa.me/919355194600" target="_blank">WhatsApp Us</a>
+            <p>
+              KH-587, 3rd floor, Moolchand Tower, near C.S Rana Complex, Block
+              I, Sector 22, Noida, Uttar Pradesh 201307
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          © 2026 Anytime Fitness Noida Sector 104. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a
+      href="https://wa.me/919355194600"
+      target="_blank"
+      class="whatsapp-float"
+      aria-label="Chat with us on WhatsApp"
+    >
+      <span class="wa-icon">
+        <svg
+          viewBox="0 0 32 32"
+          fill="currentColor"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <path
+            d="M19.11 17.2c-.29-.15-1.72-.85-1.99-.95-.27-.1-.47-.15-.66.15-.2.29-.76.95-.94 1.14-.17.2-.35.22-.64.08-.29-.15-1.23-.45-2.35-1.42-.87-.77-1.46-1.71-1.63-2-.17-.29-.02-.44.13-.58.13-.13.29-.35.44-.52.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.52-.07-.15-.66-1.6-.9-2.19-.24-.58-.49-.5-.66-.5h-.56c-.2 0-.52.07-.79.37-.27.29-1.04 1.02-1.04 2.49 0 1.46 1.07 2.88 1.21 3.08.15.2 2.09 3.19 5.06 4.47.71.31 1.27.49 1.7.63.71.22 1.36.19 1.88.12.57-.08 1.72-.7 1.97-1.37.24-.66.24-1.24.17-1.36-.07-.12-.27-.2-.56-.34Z"
+          />
+          <path
+            d="M16.03 3C8.84 3 3 8.74 3 15.81c0 2.26.6 4.46 1.74 6.39L3 29l7.04-1.83a13.15 13.15 0 0 0 5.99 1.44h.01c7.19 0 13.03-5.74 13.03-12.81C29.06 8.74 23.22 3 16.03 3Zm0 23.42h-.01a10.9 10.9 0 0 1-5.56-1.52l-.4-.24-4.18 1.09 1.12-4.06-.26-.42a10.6 10.6 0 0 1-1.64-5.46c0-5.86 4.89-10.63 10.92-10.63 6.02 0 10.92 4.77 10.92 10.63 0 5.86-4.9 10.61-10.91 10.61Z"
+          />
+        </svg>
+      </span>
+      <span>Chat with us on WhatsApp</span>
+    </a>
+  </body>
+</html>
